@@ -16,7 +16,7 @@
 
 Throughout the document, please refer to the following diagrams and data model as required, the diagrams are linked in the document as well:
 
-- D0_Diagram
+- D0_Diagram ![Local image](./Design_Diagrams/D0_Diagram.png)
 - D1_Diagram
 - D2_Diagram
 - D2_Datamodel

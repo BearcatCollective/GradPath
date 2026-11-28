@@ -15,7 +15,7 @@
 | 1.3 | 11/08/2026 | Added Assumptions and open questions, updated glossary |
 | 1.4 | 11/16/2026 | Added REQ-08, update REQ-07, and add NFR-05 to better align the requirements with the detailed design. |
 | 1.5 | 11/19/2026 | Updated User Stories table, reformatted |
-| 1.6 (Changes on this version are underlined & italics) | 11/20/2026 | Modified requirements document user stories: transfer students, and glossary term per Advisor feedback. |
+| 1.6 | 11/20/2026 | Modified requirements document user stories: transfer students, and glossary term per Advisor feedback. |
 
 ## Purpose and Scope
 

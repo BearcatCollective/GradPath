@@ -18,7 +18,7 @@ Throughout the document, please refer to the following diagrams and data model a
 
 - [D0_Diagram](./Design_Diagrams/D0_Diagram.png)
 - [D1_Diagram](./Design_Diagrams/D1_Diagram.png)
-- [D2_Diagram](./Design_Diagrams/D2_Diagram.png)
+- [D2_Diagram](./Design_Diagrams/D2_Diagram.jpg)
 - [D2_Data_Model](./Design_Diagrams/D2_Data_Model.png)
 
 Terms used in this document, including component and role names, are defined in the Glossary of the Requirements Document, v1.5.

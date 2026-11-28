@@ -16,10 +16,10 @@
 
 Throughout the document, please refer to the following diagrams and data model as required, the diagrams are linked in the document as well:
 
-- D0_Diagram [D0_Diagram](./Design_Diagrams/D0_Diagram.png)
-- D1_Diagram
-- D2_Diagram
-- D2_Datamodel
+- [D0_Diagram](./Design_Diagrams/D0_Diagram.png)
+- [D1_Diagram](./Design_Diagrams/D1_Diagram.png)
+- [D2_Diagram](./Design_Diagrams/D2_Diagram.png)
+- [D2_Data_Model](./Design_Diagrams/D2_Data_Model.png)
 
 Terms used in this document, including component and role names, are defined in the Glossary of the Requirements Document, v1.5.
 
@@ -29,7 +29,7 @@ The GradPath architecture consists of seven major components identified in the D
 
 Course information originates from the UC Website. The Web Scraper retrieves public catalog data and passes it to the Data Validator, which verifies consistency and formatting. Validated data is then imported through the Backend API and stored in the Azure Database. The Course Data component retrieves information from the Backend API and provides it to the Scheduler Website, where students generate and modify graduation plans. This flow follows the D0 architecture and supports separation of responsibilities across system components.
 
-As shown in the D0 diagram, the primary data flow is UC Website → Web Scraper → Data Validator → Backend API → Azure Database → Course Data → Scheduler Website. This architecture combines pipeline, client-server, and layered design principles to support data quality, maintainability, and responsive user interactions.
+As shown in the [D0_Diagram](./Design_Diagrams/D0_Diagram.png), the primary data flow is UC Website → Web Scraper → Data Validator → Backend API → Azure Database → Course Data → Scheduler Website. This architecture combines pipeline, client-server, and layered design principles to support data quality, maintainability, and responsive user interactions.
 
 ## Interfaces and Data Formats
 
@@ -91,7 +91,7 @@ Course_Data: [
 
 ## Database Schema
 
-The GradPath database follows a relational model and stores course catalog information, scrape history, co-op rules, and optional curriculum data. Student degree audits and graduation plans are not stored in order to satisfy privacy requirements. Detailed entity relationships are provided in the D2 data model.
+The GradPath database follows a relational model and stores course catalog information, scrape history, co-op rules, and optional curriculum data. Student degree audits and graduation plans are not stored in order to satisfy privacy requirements. Detailed entity relationships are provided in the [D2_Data_Model](./Design_Diagrams/D0_D2_Data_Model.png).
 
 ### Primary Entities
 
@@ -102,7 +102,7 @@ The GradPath database follows a relational model and stores course catalog infor
 - CoopRule
 - Curriculum (optional)
 
-Refer to the D2 Data Model for the complete database schema and entity relationship diagram.
+Refer to the [D2_Data_Model](./Design_Diagrams/D0_D2_Data_Model.png) for the complete database schema and entity relationship diagram.
 
 ## Technology Stack
 

@@ -91,7 +91,7 @@ Course_Data: [
 
 ## Database Schema
 
-The GradPath database follows a relational model and stores course catalog information, scrape history, co-op rules, and optional curriculum data. Student degree audits and graduation plans are not stored in order to satisfy privacy requirements. Detailed entity relationships are provided in the [D2_Data_Model](./Design_Diagrams/D0_D2_Data_Model.png).
+The GradPath database follows a relational model and stores course catalog information, scrape history, co-op rules, and optional curriculum data. Student degree audits and graduation plans are not stored in order to satisfy privacy requirements. Detailed entity relationships are provided in the [D2_Data_Model](./Design_Diagrams/D2_Data_Model.png).
 
 ### Primary Entities
 

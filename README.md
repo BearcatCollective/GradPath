@@ -172,17 +172,15 @@ Traces to Requirements Document v1.6.
 ## 9. Budget
 
  There have been no expenses to date and there have been no donated items.
-
-
-
+ 
 ## 10. Appendix
 
 ### 10.1 References
 
 ### 10.2 Repository Links
 
-- [demo/v1](URL)
-- [feature/web-scraper](URL)
+- [demo/v1](./demo/v1)
+- [feature/web-scraper](./feature/web-scraper)
 
 ### 10.3 [Meeting Minutes](./Meeting_Minutes.pdf)
 

@@ -179,8 +179,7 @@ Traces to Requirements Document v1.6.
 
 ### 10.2 Repository Links
 
-- [demo/v1](./demo/v1)
-- [feature/web-scraper]([./feature/web-scraper](https://github.com/BearcatCollective/GradPath/tree/feature/web-scraper/src))
+- [feature/web-scraper](https://github.com/BearcatCollective/GradPath/tree/feature/web-scraper/src)
 
 ### 10.3 [Meeting Minutes](./Meeting_Minutes.pdf)
 

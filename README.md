@@ -119,13 +119,11 @@ Traces to Requirements Document v1.6.
 | NFR02 | Process audits locally in the browser; never store them on the server. | D0: Scheduler Website (local pdf.js processing); Backend API (no audit endpoints); D2: no student entities | Designed | TC-121 to TC-123 |
 | NFR03 | A first-time user generates a plan in under 10 minutes without assistance. | D0: Scheduler Website (user interface flow) | Planned | TC-131 to TC-133 |
 | NFR04 | Successfully process at least 95% of valid audit uploads. | D0: Scheduler Website (audit parser, error handling); I4 (error message) | Planned | TC-141 to TC-143|
-
 | CON03 | Do not permanently store degree audits; no user accounts. | D0: Scheduler Website (local pdf.js processing); D2: schema contains no student data | Designed | TC-121 to TC-123 (via NFR-02) |
-
 | REQ05 | Evaluate the effect of major or minor changes on the plan. | D0: Scheduler Website; GET /majors/{code}; I8 (major maps); D2: RequirementNode, Curriculum (optional) | Planned | Not in Current Test Plan (deferred) |
 
 ---
-**Deferred**
+##**Deferred this cycle**
 | Req ID | Description | Design Component (D0/D1/D2) | Status | Test Case |
 |---|---|---|---|---|
 | REQ06 | Evaluate the effect of transfer credit incorporation on the plan. | TO BE REVIEWED: We talked about transfer students not having access to what-if (transfer students only will have access to degree audit after confirming admission) | Planned | Not in current Test Plan (deferred)) |

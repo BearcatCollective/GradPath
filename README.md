@@ -125,9 +125,11 @@ Traces to Requirements Document v1.6.
 | REQ05 | Evaluate the effect of major or minor changes on the plan. | D0: Scheduler Website; GET /majors/{code}; I8 (major maps); D2: RequirementNode, Curriculum (optional) | Planned | Not in Current Test Plan (deferred) |
 
 ---
+**Deferred**
+| Req ID | Description | Design Component (D0/D1/D2) | Status | Test Case |
+|---|---|---|---|---|
 | REQ06 | Evaluate the effect of transfer credit incorporation on the plan. | TO BE REVIEWED: We talked about transfer students not having access to what-if (transfer students only will have access to degree audit after confirming admission) | Planned | Not in current Test Plan (deferred)) |
 | REQ07 | Generate a shareable link for an academic advisor to review the plan. | D0: Scheduler Website; I7 (Scheduler Website → Advisor) | Designed | Not in current Test Plan (deferred)|
-
 | NFR05 | Provide accessible interactions, including keyboard-accessible schedule editing. | D0: Scheduler Website (dnd-kit, drag and drop-like functionalities) | Designed | Not in current Test Plan (deferred) |
 | CON01 | Use only free or open-source technologies and free-tier cloud resources. | Entire stack: React, Vite, Node.js/Express, Python/BeautifulSoup, cron, Azure SQL free tier | Designed | Not in current Test Plan (deferred) |
 | CON02 | Use only publicly available academic information and student-provided audits. | D0: UC Website → Web Scraper (I1); Data Validator; I8 (advisor-provided files) | Designed | Not in current Test Plan (deferred) |

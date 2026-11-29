@@ -75,8 +75,8 @@ Please refer to [Requirements Document](./Requirements_Document.md), Purpose and
 
 - [D0 Diagram (system architecture](./Design_Diagrams/D0_Diagram.png)
 - [D1 Diagram](./Design_Diagrams/D1_Diagram.png)
-- [D2 Diagram](./Design_Diagrams/D2_Diagram.png)
-- [D2 Data Model](./Design_Diagrams/D2_Data_Model.jpg)
+- [D2 Diagram](./Design_Diagrams/D2_Diagram.jpg)
+- [D2 Data Model](./Design_Diagrams/D2_Data_Model.png)
 
 ### 3.3 Components and Their Purpose
 The GradPath architecture consists of seven major components identified in the D0

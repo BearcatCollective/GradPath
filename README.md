@@ -105,10 +105,33 @@ data quality, maintainability, and responsive user interactions.
 - [Test Plan](./Test_Plan.md)
 
 ### 3.6 Traceability Matrix
+**Note on coverage**. The current Test Plan covers the Must requirements and NFR-03 for the CS-only first release. Rows marked "deferred" are Should or constraint items that the Test Plan lists as out of scope for this cycle; their cases will be added before the full system test. Please refer to the full [Test Plan](Test_Plan.md) for additional information on the out of scope testing during this cycle. 
 
-Traces to Requirements Document v1.6.
+Traces to Requirements Document v1.6. 
+| Req ID | Description | Design Component (D0/D1/D2) | Status | Test Case |
+|---|---|---|---|---|
+| REQ01 | Allow a student to load a degree audit in PDF format. | D0: Scheduler Website (audit upload module using pdf.js, in-browser) | Designed | TC-011 to TC-013 |
+| REQ02 | Extract completed, in-progress, and remaining courses from a valid degree audit. | D0: Scheduler Website (audit parser); I5 (Course Data → Scheduler Website); GET /api/v1/courses/lookup | Designed | TC-021 to TC-023 |
+| REQ03 | Generate and display a semester-by-semester graduation plan. | D0: Scheduler Website (plan generator, TanStack Table), Course Data, Backend API, Azure Database; I4, I5, I6; GET /courses, GET /courses/lookup; D2: Course, CourseTerm, RequirementNode | Designed | TC-031 to TC-033 |
+| REQ04 | Allow students to add, remove, or move courses in a generated plan. | D0: Scheduler Website (schedule editor using dnd-kit) | Designed | TC-041 to TC-043 |
+| REQ08 | Retrieve and maintain current UC course catalog information. | D0: UC Website, Web Scraper, Data Validator, Backend API, Azure Database; I1, I2, I3, I6; POST /imports; D2: Course, CourseTerm, CatalogPage; cron scheduler | Designed | TC-081 to TC-083  |
+| NFR01 | Generate a plan within 30 seconds for 95% of valid audit submissions. | D0: Scheduler Website (client-side plan generation, TanStack Query caching); GET /courses/lookup | Designed | TC-111 to TC-113 |
+| NFR02 | Process audits locally in the browser; never store them on the server. | D0: Scheduler Website (local pdf.js processing); Backend API (no audit endpoints); D2: no student entities | Designed | TC-121 to TC-123 |
+| NFR03 | A first-time user generates a plan in under 10 minutes without assistance. | D0: Scheduler Website (user interface flow) | Planned | TC-131 to TC-133 |
+| NFR04 | Successfully process at least 95% of valid audit uploads. | D0: Scheduler Website (audit parser, error handling); I4 (error message) | Planned | TC-141 to TC-143|
+
+| CON03 | Do not permanently store degree audits; no user accounts. | D0: Scheduler Website (local pdf.js processing); D2: schema contains no student data | Designed | TC-121 to TC-123 (via NFR-02) |
+
+| REQ05 | Evaluate the effect of major or minor changes on the plan. | D0: Scheduler Website; GET /majors/{code}; I8 (major maps); D2: RequirementNode, Curriculum (optional) | Planned | Not in Current Test Plan (deferred) |
 
 ---
+| REQ06 | Evaluate the effect of transfer credit incorporation on the plan. | TO BE REVIEWED: We talked about transfer students not having access to what-if (transfer students only will have access to degree audit after confirming admission) | Planned | Not in current Test Plan (deferred)) |
+| REQ07 | Generate a shareable link for an academic advisor to review the plan. | D0: Scheduler Website; I7 (Scheduler Website → Advisor) | Designed | Not in current Test Plan (deferred)|
+
+| NFR05 | Provide accessible interactions, including keyboard-accessible schedule editing. | D0: Scheduler Website (dnd-kit, drag and drop-like functionalities) | Designed | Not in current Test Plan (deferred) |
+| CON01 | Use only free or open-source technologies and free-tier cloud resources. | Entire stack: React, Vite, Node.js/Express, Python/BeautifulSoup, cron, Azure SQL free tier | Designed | Not in current Test Plan (deferred) |
+| CON02 | Use only publicly available academic information and student-provided audits. | D0: UC Website → Web Scraper (I1); Data Validator; I8 (advisor-provided files) | Designed | Not in current Test Plan (deferred) |
+| CON04 | Present GradPath as an advising aid, not a replacement for academic advising. | D0: Scheduler Website (advisor-verification notice in UI); I7 (advisor review link) | Planned |Not in current Test Plan (deferred) |
 
 ## 4. Project Tasks and Timeline
 
@@ -117,7 +140,7 @@ Traces to Requirements Document v1.6.
 
 ## 5. ABET Concerns Essay
 
-- [ABET Concerns Essay](./Contraints_Essay.md)
+- [ABET Concerns Essay](./Constraints_Essay.md)
 
 ---
 
@@ -140,7 +163,7 @@ Traces to Requirements Document v1.6.
 
 
 - [Abhishek Rautela]()
-- [Oriana Hernandez]()
+- [Oriana Hernandez](./Professional_Biographies/PB_hernandez.md)
 - [Michael McFarland]()
 - [Ian Collamer]()
 
@@ -167,7 +190,7 @@ Traces to Requirements Document v1.6.
 
 | Member | Total Hours | Design Notebook |
 |---|---|---|
-| Abhishek Rautela | [ ] / 45 | [notebooks/rautela_notebook.md](notebooks/rautela_notebook.md) |
-| Oriana Hernandez | [ ] / 45 | [notebooks/hernandez_notebook.md](notebooks/hernandez_notebook.md) |
-| Michael McFarland | [ ] / 45 | [notebooks/mcfarland_notebook.md](notebooks/mcfarland_notebook.md) |
-| Ian Collamer | [ ] / 45 | [notebooks/collamer_notebook.md](notebooks/collamer_notebook.md) |
+| Abhishek Rautela | [ ] / 45 | [notebooks/rautela_notebook.md](notebooks/Rautela_notebook.md) |
+| Oriana Hernandez | [ ] / 45 | [notebooks/hernandez_notebook.md](notebooks/Hernandez_notebook.md) |
+| Michael McFarland | [ ] / 45 | [notebooks/mcfarland_notebook.md](notebooks/Mcfarland_notebook.md) |
+| Ian Collamer | [ ] / 45 | [notebooks/collamer_notebook.md](notebooks/Collamer_notebook.md) |

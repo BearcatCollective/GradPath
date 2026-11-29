@@ -175,7 +175,8 @@ As requested in Assignment 14 description, Team and Self assesments were submitt
 
 - [feature/web-scraper](https://github.com/BearcatCollective/GradPath/tree/feature/web-scraper/src)
 
-### 10.2 [Meeting Minutes](./Meeting_Minutes.pdf)
+### 10.2 Meeting Minutes
+- [Meeting Minutes](./Meeting_Minutes.pdf)
 
 ### 10.3 Evidence of 45 Hours of Effort per Member
 

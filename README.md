@@ -151,11 +151,7 @@ Traces to Requirements Document v1.6.
 
 
 ## 7. Self-Assessment Essays
-
-- [Abhishek Rautela]()
-- [Oriana Hernandez]()
-- [Michael McFarland]()
-- [Ian Collamer]()
+As requested in Assignment 14 description, Team and Self assesments were submitted in canvas instead of committed to the Group repo as it has ratings for our team members. 
 
 
 
@@ -175,15 +171,13 @@ Traces to Requirements Document v1.6.
  
 ## 10. Appendix
 
-### 10.1 References
-
-### 10.2 Repository Links
+### 10.1 References and Repository Links
 
 - [feature/web-scraper](https://github.com/BearcatCollective/GradPath/tree/feature/web-scraper/src)
 
-### 10.3 [Meeting Minutes](./Meeting_Minutes.pdf)
+### 10.2 [Meeting Minutes](./Meeting_Minutes.pdf)
 
-### 10.4 Evidence of 45 Hours of Effort per Member
+### 10.3 Evidence of 45 Hours of Effort per Member
 
 | Member | Total Hours | Design Notebook |
 |---|---|---|

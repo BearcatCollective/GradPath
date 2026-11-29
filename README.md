@@ -42,7 +42,7 @@
 
 GradPath is an academic planning tool that helps UC students generate personalized graduation plans from degree audit and course catalog data. It accounts for prerequisites, transfer credits, major changes, and course availability, helping students make informed decisions and stay on track. Academic advisors can review proposed plans for compliance with program requirements and policies.
 
----
+
 
 ## 2. Project Description
 
@@ -56,7 +56,7 @@ Scope. GradPath covers degree audit upload and analysis, graduation plan generat
 Please refer to [Requirements Document](./Requirements_Document.md), Purpose and Scope. For full information.
 
 
----
+
 
 ## 3. User Stories and Design Diagrams
 
@@ -136,19 +136,19 @@ Traces to Requirements Document v1.6.
 ## 4. Project Tasks and Timeline
 
 
----
+
 
 ## 5. ABET Concerns Essay
 
 - [ABET Concerns Essay](./Constraints_Essay.md)
 
----
+
 
 ## 6. PPT Slideshow
 
 - [Final Presentation Slides]()
 
----
+
 
 ## 7. Self-Assessment Essays
 
@@ -157,7 +157,7 @@ Traces to Requirements Document v1.6.
 - [Michael McFarland]()
 - [Ian Collamer]()
 
----
+
 
 ## 8. Professional Biographies
 
@@ -167,13 +167,13 @@ Traces to Requirements Document v1.6.
 - [Michael McFarland]()
 - [Ian Collamer]()
 
----
+
 
 ## 9. Budget
 
  There have been no expenses to date and there have been no donated items.
 
----
+
 
 ## 10. Appendix
 

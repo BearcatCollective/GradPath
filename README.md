@@ -20,7 +20,7 @@
 |---|-------------------------------------------------------|
 | Requirements Document (v1.6) | [Requirements_Document](./Requirements_Document.md)   |
 | Technical Specification (v1.3) | [Technical_Specification](Technical_Specification.md) |
-| Test Plan | [Test_Plan](Test_plan.md)                             |
+| Test Plan | [Test_Plan](Test_Plan.md)                             |
 | Design Notebooks | [notebooks/](notebooks/)                              |
 
 ---

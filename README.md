@@ -1,5 +1,5 @@
 # GradPath: Final Design Report
-> CS5001 Final Design Report (Assignment #10). Tagged commit: `cs5001-final`
+> CS5001 Final Design Report. Tagged commit: `cs5001-final`
 
 ## Table of Contents
 

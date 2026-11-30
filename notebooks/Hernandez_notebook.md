@@ -45,7 +45,7 @@ Non-Applicable for this First Assignment, We all did the same for this assignmen
 
 This draft promised the fastest possible path to graduation. Our later design narrowed this to plans that follow the rules (prerequisites, availability, co-op), since the algorithm does not gurantee the shortest path. 
 
-Please see our final [Project Description](/.README.md) in our Repository. 
+Please see our final [Project Description](./README.md) in our Repository. 
 
 ### My Entry
 

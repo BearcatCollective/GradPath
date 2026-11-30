@@ -86,7 +86,7 @@ Please see our final [Project Description](README.md) in our Repository.
 >
 >Ethical constraints factor into GradPath because UC students may rely on its recommendations when making decisions that affect their graduation plans. GradPath will follow UC’s official prerequisites and course availability while making it clear that the system is an advising aid and not a replacement for an academic advisor. It will also provide multiple plans based on a student’s preferred number of credits, course format, accessibility needs, and target graduation date instead of presenting one plan as the only correct option.
 >
-Please see our final [Constraints Essay](/.Constraints_Essay.md) in our Repository.
+Please see our final [Constraints Essay](./Constraints_Essay.md) in our Repository.
 
 ### My Entry
 
@@ -114,10 +114,10 @@ We used two elicitation techniques, observation and interviews. Both with studen
 Please see our final [User Stories](./User_Stories.pdf) in our Repository.
 ### My Entry
 
-- **What I worked on:** [tasks, files, components]
-- **Decisions I made:** [what you chose and why]
+- **What I worked on:** 
+- **Decisions I made:** 
 - **Hours:** [ ]
-- **What was blocking me:** [blockers, or "None"]
+- **What was blocking me:**
 - **Reconstructed after the fact:** [ ] No (written during the week)
 
 ---

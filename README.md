@@ -140,8 +140,7 @@ Traces to Requirements Document v1.6.
 
 ## 5. ABET Concerns Essay
 
-- [ABET Concerns Essay](./Constraints_Essay.md)
-- [Ethics Statement](./Ethics_Statement.md): privacy, security, licensing, attribution and AI-use disclosure
+- [ABET Concerns Essay](./Ethics_Statement.md): privacy, security, licensing, attribution and AI-use disclosure
 - [NOTICE](./NOTICE.md): third-party libraries, datasets, fonts and their licenses
 
 

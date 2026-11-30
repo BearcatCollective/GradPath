@@ -394,7 +394,7 @@ See our [Final Presentation](../Presentation/)
 - The final report (README.md) was produced with all required information, we made sure to have all documentation added to our repo to successfully link it to our README.md plus extra documentation like first drafts, etc to link to our design notebooks. 
 - At the start of the semester we decided as a team, that the Documentation lead would maintain the repository and final desing notebook. Once we saw that the notebooks were individual entries, we decided to use the Group design notebook as a base strucutre for each teammate personal notebook with a starting summary of the assingments/ what we worked on as a team (shared responsibility) and a section of the individual work each one of us made (My entry).
 
-See our [README](../README.md) for our final report and our [notebooks folder](./notebooks/) for our individual design notebooks using this structure. 
+See our [README](../README.md) for our final report and our [notebooks folder](./) for our individual design notebooks using this structure. 
 
 ### My Entry
 

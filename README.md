@@ -135,7 +135,8 @@ Traces to Requirements Document v1.6.
 
 ## 4. Project Tasks and Timeline
 
-
+- [Tasklist](./Tasklist.md): All tasks required for this project
+- [Timeline](./Planning/Timeline.docx): Timeline showing planned completion dates of tasks
 
 
 ## 5. ABET Concerns Essay

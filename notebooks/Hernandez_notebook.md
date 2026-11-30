@@ -258,11 +258,11 @@ See our final [D2 Detailed Design](../Design_Diagrams/D2_Detailed_Design.pdf)
 
 ---
 
-## Week 8 MISSING MISSING MISSING
+## Week 8 
 
 ### What we worked on (Assignment submissions/Design)
 
-[What the team did this week: meetings, milestones, deliverables, decisions made together.]
+- We worked on the assignment 8 (Task list, milestones, timeline and effort matrix) turned the finished designs D0 to D2) into a plan with owners and dates.
 
 ### My Entry
 

@@ -159,10 +159,10 @@ As requested in Assignment 14 description, Team and Self assesments were submitt
 ## 8. Professional Biographies
 
 
-- [Abhishek Rautela]()
+- [Abhishek Rautela](./Professional_Biographies/PB_Rautela.md)
 - [Oriana Hernandez](./Professional_Biographies/PB_hernandez.md)
-- [Michael McFarland]()
-- [Ian Collamer]()
+- [Michael McFarland](./Professional_Biographies/PB_Mcfarland.md)
+- [Ian Collamer](./Professional_Biographies/PB_Collamer.md)
 
 
 

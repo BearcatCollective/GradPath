@@ -45,7 +45,7 @@ Non-Applicable for this First Assignment, We all did the same for this assignmen
 
 This draft promised the fastest possible path to graduation. Our later design narrowed this to plans that follow the rules (prerequisites, availability, co-op), since the algorithm does not gurantee the shortest path. 
 
-Please see our final [Project Description](README.md) in our Repository. 
+Please see our final [Project Description](../README.md) in our Repository. 
 
 ### My Entry
 
@@ -86,7 +86,7 @@ Please see our final [Project Description](README.md) in our Repository.
 >
 >Ethical constraints factor into GradPath because UC students may rely on its recommendations when making decisions that affect their graduation plans. GradPath will follow UC’s official prerequisites and course availability while making it clear that the system is an advising aid and not a replacement for an academic advisor. It will also provide multiple plans based on a student’s preferred number of credits, course format, accessibility needs, and target graduation date instead of presenting one plan as the only correct option.
 >
-Please see our final [Constraints Essay](./Constraints_Essay.md) in our Repository.
+Please see our final [Constraints Essay](../Constraints_Essay.md) in our Repository.
 
 ### My Entry
 
@@ -111,7 +111,7 @@ Please see our final [Constraints Essay](./Constraints_Essay.md) in our Reposito
 
 We used two elicitation techniques, observation and interviews. Both with students and academic advisors, reviewed how each stakeholder's current workflow works before writing any story, so the stories describe real points. 
 
-Please see our final [User Stories](./User_Stories.pdf) in our Repository.
+Please see our final [User Stories](../User_Stories.pdf) in our Repository.
 ### My Entry
 
 - **What I worked on:** 
@@ -191,7 +191,7 @@ Please see our final [User Stories](./User_Stories.pdf) in our Repository.
 
 These decisions were finalized in Week 6 after revising the D0 draft below.
 
-See our final D0 in the [Design_Diagrams](./Design_Diagrams/D0_High_Level_Design.pdf) folder.
+See our final D0 in the [Design_Diagrams](../Design_Diagrams/D0_High_Level_Design.pdf) folder.
 
 ### My Entry
 
@@ -219,7 +219,7 @@ See our final D0 in the [Design_Diagrams](./Design_Diagrams/D0_High_Level_Design
   React over [plain JavaScript and Flask], justified on skills, licensing,
   community, performance, and cost.
 
-See our final [D1 Detailed Design](./Design_Diagrams/D1_Detailed_Design.pdf)
+See our final [D1 Detailed Design](../Design_Diagrams/D1_Detailed_Design.pdf)
 in the Design_Diagrams folder.
 
 ### Documents/ Diagrams first drafts (D1 Data Model)
@@ -246,7 +246,7 @@ in the Design_Diagrams folder.
 - Designed a tracebility table, every requirement mapped to a design element. 
 - We also worked on the finished components, revisiting D0 and updating them. Finished our Edge cases and error handling.Also finished the Design reationale. 
 
-See our final [D2 Detailed Design](./Design_Diagrams/D2_Detailed_Design.pdf)
+See our final [D2 Detailed Design](../Design_Diagrams/D2_Detailed_Design.pdf)
 
 ### My Entry
 
@@ -287,7 +287,7 @@ See our final [D2 Detailed Design](./Design_Diagrams/D2_Detailed_Design.pdf)
 - Advisor Review: we sent both drafts to our advisor and met on 11/20.
 - Documents version logs are included in the first page and can be found on our repository under our README.md
 
-See [Requirements Document](./Requirements_Document.md) and
+See [Requirements Document](../Requirements_Document.md) and
 ### My Entry
 
 - **What I worked on:** [tasks, files, components]
@@ -307,7 +307,7 @@ See [Requirements Document](./Requirements_Document.md) and
 - Scope: This cycle tests the Must requirements. Also we focused on CS students only for this cycle. 
 - Out of Scope: Transfer credit is still under review because transfer students get no degree audit until admission and confirmation. Won't items, other majors and third-party libraries are not tested. We also do not test for shorter plan since algortihm 1 only promises plans that follow the rules for UC. 
 
-- See our [Test Plan](./Test_Plan.md)
+- See our [Test Plan](../Test_Plan.md)
 
 ### My Entry
 
@@ -327,7 +327,7 @@ See [Requirements Document](./Requirements_Document.md) and
 - This work reinforced the constraints from week 3, shaped the advisor verification notice in the UI. We produced the Privacy, Security, licensing summaries and Attribution list and AI-disclosure.
 - Our Constraints essay we revised and updated accordingly. 
 
-See our [Ethics Statement](./Ethics_Statement.md) and our revised [Constraints_Essay](./Constraints_Essay.md).
+See our [Ethics Statement](../Ethics_Statement.md) and our revised [Constraints_Essay](../Constraints_Essay.md).
 
 ### My Entry
 
@@ -349,7 +349,7 @@ See our [Ethics Statement](./Ethics_Statement.md) and our revised [Constraints_E
 - We practiced and split the slide sections to match our recording plan and timing. Also designed a plan to present. 
 - In the feedback request to our advisor we also requested her to submit the final advisor assessment rubirc with time for our week 14-15 canvas submission, so we don't have a delsayed submission. 
 
-See our [draft deck](./Presentation/)
+See our [draft deck](../Presentation/)
 
 ### Re-drawn D0 Diagram for a live audience
 
@@ -374,7 +374,7 @@ See our [draft deck](./Presentation/)
 - We uploaded the recorded presentation and our final deck to canvas and committed them to our repo.
 - We continued preparing for our Oral presentation on November 25th, 2026.
 
-See our [Final Presentation](./Presentation/)
+See our [Final Presentation](../Presentation/)
 
 ### My Entry
 
@@ -394,7 +394,7 @@ See our [Final Presentation](./Presentation/)
 - The final report (README.md) was produced with all required information, we made sure to have all documentation added to our repo to successfully link it to our README.md plus extra documentation like first drafts, etc to link to our design notebooks. 
 - At the start of the semester we decided as a team, that the Documentation lead would maintain the repository and final desing notebook. Once we saw that the notebooks were individual entries, we decided to use the Group design notebook as a base strucutre for each teammate personal notebook with a starting summary of the assingments/ what we worked on as a team (shared responsibility) and a section of the individual work each one of us made (My entry).
 
-See our [README](./README.md)
+See our [README](../README.md)
 
 ### My Entry
 

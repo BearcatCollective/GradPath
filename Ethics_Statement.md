@@ -165,7 +165,7 @@ Non-code assets: the Inter font by Rasmus Andersson (OFL-1.1) and the Cal Sans f
 Our team made every design decision in GradPath, including reading audits in the browser, dropping the name, UC ID and GPA, having no logins, the CS-only first release and our choice of tools and licenses. AI tools did not make any of these decisions. They only helped us organize the decisions we had already made and put them on paper, and we checked everything they wrote against our own documents. Each member confirms that GradPath's architecture, data model, priorities and design rationale were the team's own:
 
 - Abhishek Rautela: ___Abhishek Rautela_________________
-- Oriana Hernandez: ____________________
+- Oriana Hernandez: _**Oriana Hernandez Alvarado**_
 - Michael McFarland: ____________________
 - Ian Collamer: ____________________
 

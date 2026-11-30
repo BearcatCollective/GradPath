@@ -6,6 +6,8 @@
 
 **Note.** For some weeks we added a section name **Documents first draft** , some weeks have more than one document for submission, and for the design of each, if the first draft (done in class or an informal meeting)  changed a lot from the final comitted repo document we added it to the design notebook to show the evolution of our documents and thought process for submissions and system design.
 
+**Note** Additional information on our meetings and work done can be found in out [Meeting Minutes](../Meeting_Minutes.md)
+
 ## Week 1
 
 ### What we worked on (Assignment submissions/Design)

@@ -111,7 +111,7 @@ Please see our final [Constraints Essay](../Constraints_Essay.md) in our Reposit
 
 We used two elicitation techniques, observation and interviews. Both with students and academic advisors, reviewed how each stakeholder's current workflow works before writing any story, so the stories describe real points. 
 
-Please see our final [User Stories](../User_Stories.pdf) in our Repository.
+Please see our final [User Stories](../User_Stories.md) in our Repository.
 ### My Entry
 
 - **What I worked on:** 

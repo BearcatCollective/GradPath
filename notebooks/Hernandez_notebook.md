@@ -24,7 +24,7 @@ Each team member wrote a biography in Markdown with contact information, co-op w
 
 Non-Applicable for this First Assignment, We all did the same for this assignment. Just left the hours worked
 
-- **Hours:** []
+- **Hours:** [1]
 - **Reconstructed after the fact:** [X] No (written during the week)
 
 ---
@@ -51,10 +51,10 @@ Please see our final [Project Description](../README.md) in our Repository.
 
 ### My Entry
 
-- **What I worked on:** 
-- **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:** 
+- **What I worked on:** We all brainstormed project ideas and names in person.
+- **Decisions I made:** This week, all decision were made as a group fully, because we were starting to figure out how to start the project, and want did we actually want as a group, see if we matched to work together. 
+- **Hours:** [1]
+- **What was blocking me:** No block
 - **Reconstructed after the fact:** [X] No (written during the week)
 
 ---
@@ -92,11 +92,11 @@ Please see our final [Constraints Essay](../Constraints_Essay.md) in our Reposit
 
 ### My Entry
 
-- **What I worked on:** 
-- **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:**
-- **Reconstructed after the fact:** [ ] No (written during the week)
+- **What I worked on:** This week we established our functional roles in the team, and decided I would be the document owner so I wrote down a team contract template so we could all sign and edit, created our shared drive with each weeks canvas deliverable spots and meeting minutes documents. We also discussed the contraints essay as a group and emails our advisor.
+- **Decisions I made:** I chose to be the documentation owner, and we all voted for each decision taken. 
+- **Hours:** [2]
+- **What was blocking me:** No block
+- **Reconstructed after the fact:** [X] No (written during the week)
 
 ---
 
@@ -113,14 +113,13 @@ Please see our final [Constraints Essay](../Constraints_Essay.md) in our Reposit
 
 We used two elicitation techniques, observation and interviews. Both with students and academic advisors, reviewed how each stakeholder's current workflow works before writing any story, so the stories describe real points. 
 
-Please see our final [User Stories](../User_Stories.md) in our Repository.
+See our final [User Stories](../User_Stories.md) in our Repository.
 ### My Entry
 
-- **What I worked on:** 
-- **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:**
-- **Reconstructed after the fact:** [ ] No (written during the week)
+- **What I worked on:** After discussing each possible stakeholder we all decided the main primary, secondary and hidden ones and voted to keep them. It was an extensive discussion as we as UC students are also primery stakeholders and have all the student perspective of the workflow for registration and planning for courses. We noticed still we all had different versions of it and wanted to make sure we tackled most possible perspectives of the workflow and how a student would use our system.
+- **Hours:** [2]
+- **What was blocking me:** No Block
+- **Reconstructed after the fact:** [X] No (written during the week)
 
 ---
 
@@ -197,10 +196,10 @@ See our final D0 in the [Design_Diagrams](../Design_Diagrams/D0_High_Level_Desig
 
 ### My Entry
 
-- **What I worked on:** 
-- **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:** 
+- **What I worked on:** I worked on the component responsibility table and the goal statement. Also produced the Decision Logs.
+- **Decisions I made:** All sections we are individually responsible for, we decide what to include, our team specifically works so that everyone reviews and accepts your documentation before submission. 
+- **Hours:** [3]
+- **What was blocking me:** I had to wait for previous sections before starting the decision log to make sure i got everything we worked on properly documented. 
 - **Reconstructed after the fact:** [X] No (written during the week)
 
 ---
@@ -232,11 +231,10 @@ in the Design_Diagrams folder.
 
 ### My Entry
 
-- **What I worked on:** 
-- **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:** 
-- **Reconstructed after the fact:**  [ ] No (written during the week)
+- **What I worked on and Decisions I made:** :** First draft of the D1 data model and the table with a decision and reason why our data model is the way it is; that was then reviewed and updated to better demonstrate our data model by the rest of the team. Worked on technology choices with justification as well. 
+- **Hours:** [3]
+- **What was blocking me:** No blocks
+- **Reconstructed after the fact:**  [X] No (written during the week)
 
 ---
 
@@ -244,7 +242,7 @@ in the Design_Diagrams folder.
 
 ### What we worked on (Assignment submissions/Design)
 
-- We prodced Assignment 7 (Detailed System Design, Design D2), closed the design phase. D2 finished every remaining component with a data model, behavior and interfacen and this week's PDF is the consolidated Assignment 4 packet. 
+- We prodced Assignment 7 (Detailed System Design, Design D2), closed the design phase. D2 finished every remaining component with a data model, behavior and interfaces and this week's PDF is the consolidated Assignment 4 packet. 
 - Designed a tracebility table, every requirement mapped to a design element. 
 - We also worked on the finished components, revisiting D0 and updating them. Finished our Edge cases and error handling.Also finished the Design reationale. 
 
@@ -252,11 +250,11 @@ See our final [D2 Detailed Design](../Design_Diagrams/D2_Detailed_Design.pdf)
 
 ### My Entry
 
-- **What I worked on:** 
-- **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:** 
-- **Reconstructed after the fact:** [ ] No (written during the week)
+- **What I worked on:** I was not fully involved in this submission. my teammates took care of the main document and I focused on the repository and documenting our progress. 
+- **Decisions I made:** n/a
+- **Hours:** [ .5]
+- **What was blocking me:** n/a
+- **Reconstructed after the fact:** [X] No (written during the week)
 
 ---
 
@@ -270,7 +268,7 @@ See our final [D2 Detailed Design](../Design_Diagrams/D2_Detailed_Design.pdf)
 
 - **What I worked on:**
 - **Decisions I made:** 
-- **Hours:** [ ]
+- **Hours:** [1 ]
 - **What was blocking me:** 
 - **Reconstructed after the fact:**  [ ] No (written during the week)
 
@@ -289,14 +287,15 @@ See our final [D2 Detailed Design](../Design_Diagrams/D2_Detailed_Design.pdf)
 - Advisor Review: we sent both drafts to our advisor and met on 11/20.
 - Documents version logs are included in the first page and can be found on our repository under our README.md
 
-See [Requirements Document](../Requirements_Document.md) and
+See [Requirements Document](../Requirements_Document.md) 
+
 ### My Entry
 
-- **What I worked on:** [tasks, files, components]
-- **Decisions I made:** [what you chose and why]
-- **Hours:** [ ]
-- **What was blocking me:** [blockers, or "None"]
-- **Reconstructed after the fact:** [ ] Yes (written later, based on commits/messages/calendar) / [ ] No (written during the week)
+- **What I worked on:** As this was more of a documentation week, we all worked together to complete the technical specifciation and the requirements document was something I focused more, getting all the previous documents to do a summary with the required sections. 
+- **Decisions I made:** I requested feedback from our advisor and made sure to add it to our requirements document and documented for future reference. I worked with our advisor on the assumptions and open questions as for some of the open questions she had answers so we explored what other open questions there might be still. 
+- **Hours:** [5]
+- **What was blocking me:** No blocks
+- **Reconstructed after the fact:** [X] No (written during the week)
 
 ---
 
@@ -313,11 +312,11 @@ See [Requirements Document](../Requirements_Document.md) and
 
 ### My Entry
 
-- **What I worked on:** 
-- **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:** 
-- **Reconstructed after the fact:** [ ] No (written during the week)
+- **What I worked on:** This week I mostly reviewed the documentation adn we all worked on submitting it. 
+- **Decisions I made:** No specific decision was made. 
+- **Hours:** [1 ]
+- **What was blocking me:** no block
+- **Reconstructed after the fact:** [X] No (written during the week)
 
 ---
 
@@ -333,11 +332,11 @@ See our [Ethics Statement](../Ethics_Statement.md) and our revised [Constraints_
 
 ### My Entry
 
-- **What I worked on:** 
+- **What I worked on:** revised the document, we all signed and declare our AI usages for the ethics statement. 
 - **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:** 
-- **Reconstructed after the fact:** [ ] No (written during the week)
+- **Hours:** [1 ]
+- **What was blocking me:** no block
+- **Reconstructed after the fact:** [x ] No (written during the week)
 
 ---
 
@@ -360,9 +359,9 @@ See our [draft deck](../Presentation/)
 
 ### My Entry
 
-- **What I worked on:** 
-- **Decisions I made:** 
-- **Hours:** [ ]
+- **What I worked on:** Produced the slide deck to work on with the required information, and split the different sections of assignment submission so we all worked on a part. Practiced the live presentation with the slides as well. 
+- **Decisions I made:** I
+- **Hours:** [ 3]
 - **What was blocking me:** 
 - **Reconstructed after the fact:** [ ] No (written during the week)
 
@@ -380,11 +379,11 @@ See our [Final Presentation](../Presentation/)
 
 ### My Entry
 
-- **What I worked on:** 
-- **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:** 
-- **Reconstructed after the fact:** [ ] No (written during the week)
+- **What I worked on:** I recorded my slides and made sure they were the time we all accorded. We did the in person presentation on november 25th and I requested feedback from the advisor on our slides as well, also requested for her to give us a final advisor assesment and provided her a rubric for it. 
+- **Decisions I made:** All decisions were taken as a group including how to record\format. and the time esch of us would need to talk. 
+- **Hours:** [2]
+- **What was blocking me:** No blocks
+- **Reconstructed after the fact:** [X] No (written during the week)
 
 ---
 
@@ -400,17 +399,18 @@ See our [README](../README.md) for our final report and our [notebooks folder](.
 
 ### My Entry
 
-- **What I worked on:** 
+- **What I worked on:** As documentation lead I cmade sure the repo had all the files and folders we needed for our final submission. Created the readme and made a general design notebook template for eveyrone on the team, then had sections for each of us to add our own work. I worked mostly on making sure all our work was well documented and ready for a final review. 
 - **Decisions I made:** 
-- **Hours:** [ ]
-- **What was blocking me:** 
+- **Hours:** [7 ]
+- **What was blocking me:** No blocks
 - **Reconstructed after the fact:** [ ] No (written during the week)
 
 ---
 
 ## Total Hours
 
-**Total hours: [ ]**
+**Total hours: [ 33]**
 
 ## Summary
-
+During this semester we all worked in the assignments, splitting our parts and discussing main decisions and design options for our system. Besides assignments I focused on documenting eveyrything and took care of most minute meetings. 
+note. As we are a group of 4 I believe 33 hours is a reasonable amount of hours to work on the project as we divided the work. 

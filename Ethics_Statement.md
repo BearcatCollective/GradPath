@@ -166,6 +166,6 @@ Our team made every design decision in GradPath, including reading audits in the
 
 - Abhishek Rautela: ___Abhishek Rautela_________________
 - Oriana Hernandez: _**Oriana Hernandez Alvarado**_
-- Michael McFarland: ____________________
+- Michael McFarland: Michael McFarland
 - Ian Collamer: _**Ian Collamer**_
 

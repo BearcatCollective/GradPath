@@ -24,7 +24,7 @@ Each team member wrote a biography in Markdown with contact information, co-op w
 
 Non-Applicable for this First Assignment, We all did the same for this assignment. Just left the hours worked
 
-- **Hours:** [1]
+- **Hours:** [2]
 
 ---
 
@@ -52,7 +52,7 @@ Please see our final [Project Description](../README.md) in our Repository.
 
 - **What I worked on:** Together, we all tried to figure out what project to work on and afterwards what the name of our team should be.
 - **Decisions I made:** I decided with the group to go with our graduation scheduler idea and the name GradPath
-- **Hours:** [2]
+- **Hours:** [4]
 
 ---
 
@@ -91,7 +91,7 @@ Please see our final [Constraints Essay](../Constraints_Essay.md) in our Reposit
 
 - **What I worked on:** I worked with the group on writing the team contract and determining roles. I also worked on the constraints essay.
 - **Decisions I made:** I chose two of the constraints that would be included in the essay.
-- **Hours:** [2]
+- **Hours:** [4]
 
 ---
 
@@ -113,7 +113,7 @@ See our final [User Stories](../User_Stories.md) in our Repository.
 
 - **What I worked on:** I helped come up with stakeholders from each category, trying to determine who would be most affected by our application. I helped write some of the Acceptance Criteria section.
 - **Decisions I made:** Decided the flow of AC-01.1.
-- **Hours:** [2]
+- **Hours:** [4]
 
 ---
 
@@ -192,7 +192,7 @@ See our final D0 in the [Design_Diagrams](../Design_Diagrams/D0_High_Level_Desig
 
 - **What I worked on:** I worked on the block diagram and creating the visual for it. I also worked on various parts of the rest of the document.
 - **Decisions I made:** What program to make the block diagram in, as well as what components should be a part of it.
-- **Hours:** [2]
+- **Hours:** [4]
 
 ---
 
@@ -225,7 +225,7 @@ in the Design_Diagrams folder.
 
 - **What I worked on:** I worked the core algorithms and the API contract.
 - **Decisions I made:** What algorithm should be used for our graduation plan, as well as what endpoints we would be exposing for our application to use.
-- **Hours:** [4]
+- **Hours:** [6]
 
 ---
 
@@ -243,7 +243,7 @@ See our final [D2 Detailed Design](../Design_Diagrams/D2_Detailed_Design.pdf)
 
 - **What I worked on:** I worked on some of the component descriptions of the D2 diagram.
 - **Decisions I made:** None
-- **Hours:** [1]
+- **Hours:** [2]
 
 ---
 
@@ -257,7 +257,7 @@ See our final [D2 Detailed Design](../Design_Diagrams/D2_Detailed_Design.pdf)
 
 - **What I worked on:** I did the majority of the assignment, as this one was submitted behind schedule and assignments were being split between team members.
 - **Decisions I made:** Decided on all tasks, milestones, and risks.
-- **Hours:** [5]
+- **Hours:** [10]
 
 ---
 
@@ -317,7 +317,7 @@ See our [Ethics Statement](../Ethics_Statement.md) and our revised [Constraints_
 
 - **What I worked on:** I reviewed the document and signed to declare no AI usage. 
 - **Decisions I made:** None
-- **Hours:** [0.5]
+- **Hours:** [1]
 
 ---
 
@@ -342,7 +342,7 @@ See our [draft deck](../Presentation/)
 
 - **What I worked on:** Created the constraints slide, fixed broken formatting and inconsistent styling across slides, and practiced my reading of slides 6 and 7.
 - **Decisions I made:** What constraints to include on the slides, and how to format the slides.
-- **Hours:** [3]
+- **Hours:** [6]
 
 ---
 
@@ -360,7 +360,7 @@ See our [Final Presentation](../Presentation/)
 
 - **What I worked on:** Presented our project and slides with my team. Also recorded my section of the slides.
 - **Decisions I made:** None
-- **Hours:** [2]
+- **Hours:** [4]
 
 ---
 
@@ -378,13 +378,13 @@ See our [README](../README.md) for our final report and our [notebooks folder](.
 
 - **What I worked on:** Filled out my sections of the Design Notebook with the notes I had taken throughout the semester.
 - **Decisions I made:** None
-- **Hours:** [2]
+- **Hours:** [4]
 
 ---
 
 ## Total Hours
 
-**Total hours: [26.5]**
+**Total hours: [53]**
 
 ## Summary
 I worked on primarily earlier assignments, and later focused more on creating the web scraper code in our repository. Overall I think that we worked well as a team and have a great project so far.

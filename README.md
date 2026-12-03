@@ -185,6 +185,6 @@ As requested in Assignment 14 description, Team and Self assesments were submitt
 | Member | Total Hours | Design Notebook |
 |---|---|---|
 | Abhishek Rautela | [ ] / 45 | [notebooks/rautela_notebook.md](notebooks/Rautela_notebook.md) |
-| Oriana Hernandez | [33 ] / 45 | [notebooks/hernandez_notebook.md](notebooks/Hernandez_notebook.md) |
+| Oriana Hernandez | [30 ] / 45 | [notebooks/hernandez_notebook.md](notebooks/Hernandez_notebook.md) |
 | Michael McFarland | [ ] / 45 | [notebooks/mcfarland_notebook.md](notebooks/Mcfarland_notebook.md) |
 | Ian Collamer | [ ] / 45 | [notebooks/collamer_notebook.md](notebooks/Collamer_notebook.md) |

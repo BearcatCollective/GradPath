@@ -198,7 +198,7 @@ See our final D0 in the [Design_Diagrams](../Design_Diagrams/D0_High_Level_Desig
 
 - **What I worked on:** I worked on the component responsibility table and the goal statement. Also produced the Decision Logs.
 - **Decisions I made:** All sections we are individually responsible for, we decide what to include, our team specifically works so that everyone reviews and accepts your documentation before submission. 
-- **Hours:** [3]
+- **Hours:** [2]
 - **What was blocking me:** I had to wait for previous sections before starting the decision log to make sure i got everything we worked on properly documented. 
 - **Reconstructed after the fact:** [X] No (written during the week)
 
@@ -232,7 +232,7 @@ in the Design_Diagrams folder.
 ### My Entry
 
 - **What I worked on and Decisions I made:** :** First draft of the D1 data model and the table with a decision and reason why our data model is the way it is; that was then reviewed and updated to better demonstrate our data model by the rest of the team. Worked on technology choices with justification as well. 
-- **Hours:** [3]
+- **Hours:** [2]
 - **What was blocking me:** No blocks
 - **Reconstructed after the fact:**  [X] No (written during the week)
 
@@ -268,7 +268,7 @@ See our final [D2 Detailed Design](../Design_Diagrams/D2_Detailed_Design.pdf)
 
 - **What I worked on:**
 - **Decisions I made:** 
-- **Hours:** [1 ]
+- **Hours:** [0]
 - **What was blocking me:** 
 - **Reconstructed after the fact:**  [ ] No (written during the week)
 
@@ -409,7 +409,7 @@ See our [README](../README.md) for our final report and our [notebooks folder](.
 
 ## Total Hours
 
-**Total hours: [ 33]**
+**Total hours: [ 30]**
 
 ## Summary
 During this semester we all worked in the assignments, splitting our parts and discussing main decisions and design options for our system. Besides assignments I focused on documenting eveyrything and took care of most minute meetings. 
